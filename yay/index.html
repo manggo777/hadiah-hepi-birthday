@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowers For You</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="stars" id="stars"></div>
+
+    <!-- HALAMAN AWAL -->
+    <section class="opening" id="opening">
+        <h3>TAP TO OPEN</h3>
+        <div class="heart" onclick="openGift()">💜</div>
+    </section>
+
+    <!-- HALAMAN BUNGA -->
+    <section class="main" id="main">
+
+        <h1>Flowers For You</h1>
+
+        <div class="bouquet">
+
+            <div class="flowers" id="flowers"></div>
+
+            <div class="wrapper"></div>
+
+            <div class="ribbon"></div>
+
+        </div>
+
+        <!-- AMPLOP -->
+        <div class="envelope" onclick="openLetter()">
+            <div class="envelope-flap"></div>
+            <div class="envelope-heart">♥</div>
+        </div>
+
+        <p class="hint">Click the envelope 💌</p>
+
+    </section>
+
+    <!-- SURAT -->
+    <div class="letter-container" id="letter">
+        <div class="letter">
+            <button class="close" onclick="closeLetter()">×</button>
+
+            <div class="letter-content">
+                <h2>For You 💜</h2>
+
+                <p>
+                    Hai, seseorang yang spesial.
+                    <br><br>
+                    Aku ingin memberikan bunga ini
+                    sebagai tanda bahwa kamu adalah
+                    seseorang yang berharga.
+                    <br><br>
+                    Semoga harimu selalu dipenuhi
+                    kebahagiaan dan hal-hal indah.
+                    <br><br>
+                    With love 💐
+                </p>
+
+                <span>♡</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
